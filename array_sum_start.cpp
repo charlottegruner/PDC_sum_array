@@ -18,7 +18,7 @@ int main(void){
     long  sum = 0;
     
     for (int j = 0; j < N; j++) {
-        sum += array[j]; //each thread computes a local sum
+        sum += array[j]; 
     }
 
     cout << "sum is " << sum << endl;
